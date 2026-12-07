@@ -7,7 +7,7 @@ A Claude Code plugin for running a high-volume European and performance car shop
 In Claude Code:
 
 ```
-/plugin marketplace add <github-user>/<repo>
+/plugin marketplace add bradyGT08/P3-Auto-works-Skillset-List
 /plugin install p3-social-media-skills@p3-auto-works
 ```
 

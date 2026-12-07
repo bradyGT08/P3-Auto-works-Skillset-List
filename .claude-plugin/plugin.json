@@ -1,0 +1,11 @@
+{
+  "name": "p3-social-media-skills",
+  "description": "38 curated social media skills plus a P3 Auto Works brand layer and a /weekly-content command for running a high-volume European and performance car shop's social media.",
+  "version": "1.0.0",
+  "author": {
+    "name": "P3 Auto Works"
+  },
+  "homepage": "https://p3autoworks.com",
+  "license": "MIT",
+  "keywords": ["social-media", "automotive", "car-shop", "instagram", "tiktok", "youtube-shorts", "facebook"]
+}

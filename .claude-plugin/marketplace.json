@@ -1,0 +1,14 @@
+{
+  "name": "p3-auto-works",
+  "owner": {
+    "name": "P3 Auto Works"
+  },
+  "plugins": [
+    {
+      "name": "p3-social-media-skills",
+      "source": "./",
+      "description": "38 curated social media skills plus a P3 Auto Works brand layer and a /weekly-content command for a high-volume European and performance car shop.",
+      "version": "1.0.0"
+    }
+  ]
+}
